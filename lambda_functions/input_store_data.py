@@ -11,7 +11,7 @@ dynamodb = boto3.resource('dynamodb')
 cloudwatch = boto3.client('cloudwatch')
 
 # Environment variables
-SNS_TOPIC_ARN = os.environ.get('SNS_TOPIC_ARN', 'arn:aws:sns:eu-north-1:984158813029:EmotionAlerts')
+SNS_TOPIC_ARN = os.environ.get('SNS_TOPIC_ARN', 'arn:aws:sns:eu-north-1:YOUR_ACCOUNT_ID:EmotionAlerts')
 S3_BUCKET_NAME = os.environ.get('S3_BUCKET_NAME', 'emotion-detection-data-18-june')
 emotion_table = dynamodb.Table('EmotionDetectionDB')
 
