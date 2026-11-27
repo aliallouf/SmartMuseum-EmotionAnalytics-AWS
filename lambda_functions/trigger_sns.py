@@ -4,7 +4,7 @@ import json
 from datetime import datetime, timedelta
 
 # SNS config
-SNS_TOPIC_ARN = os.environ.get('SNS_TOPIC_ARN', 'arn:aws:sns:eu-north-1:984158813029:EmotionAlerts')
+SNS_TOPIC_ARN = os.environ.get('SNS_TOPIC_ARN', 'arn:aws:sns:eu-north-1:YOUR_ACCOUNT_ID:EmotionAlerts')
 sns_client = boto3.client('sns')
 
 # DynamoDB config
