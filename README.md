@@ -156,7 +156,7 @@ This section outlines the manual deployment process for your AWS Lambda function
     * **Configure Environment Variables:**
         For `input_store_data.py` and `trigger_sns.py`, set the `SNS_TOPIC_ARN` environment variable to the ARN of the SNS topic you created earlier.
         ```
-        SNS_TOPIC_ARN: arn:aws:sns:eu-north-1:984158813029:EmotionAlerts
+        SNS_TOPIC_ARN: arn:aws:sns:eu-north-1:YOUR_ACCOUNT_ID:EmotionAlerts
         ```
         *(Update the ARN with your actual AWS account ID and region).*
         For `input_store_data.py`, if you enable S3 storage, also set `S3_BUCKET_NAME`.
